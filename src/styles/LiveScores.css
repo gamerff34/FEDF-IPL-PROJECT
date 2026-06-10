@@ -1,0 +1,63 @@
+.live-scores {
+  padding: 1rem;
+}
+
+.variant-selector {
+  margin-bottom: 1rem;
+}
+
+.matches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.match-card {
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-soft);
+  min-width: 0;
+}
+
+.match-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+  color: var(--accent-blue);
+}
+
+.match-card p {
+  margin: 0.5rem 0;
+  color: var(--text-secondary);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.status-live {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.status-upcoming {
+  background: rgba(59, 130, 246, 0.16);
+  color: var(--accent-blue);
+}
+
+.status-completed {
+  background: rgba(239, 68, 68, 0.16);
+  color: var(--accent-red);
+}
+
+@media (max-width: 768px) {
+  .matches {
+    grid-template-columns: 1fr;
+  }
+}

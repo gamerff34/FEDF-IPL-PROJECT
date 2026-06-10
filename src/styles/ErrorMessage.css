@@ -1,0 +1,8 @@
+.error-message {
+  padding: 1rem;
+  background: rgba(248, 113, 113, 0.16);
+  color: #fee2e2;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 0.95rem;
+  margin: 1rem 0;
+}

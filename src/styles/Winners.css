@@ -1,0 +1,33 @@
+.winners {
+  padding: 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.filter {
+  margin-bottom: 1rem;
+}
+
+.winners-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.winners-table th,
+.winners-table td {
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: var(--text-primary);
+}
+
+.winners-table th {
+  background: rgba(15, 23, 42, 0.95);
+  color: var(--accent-blue);
+  font-weight: 700;
+}
+
+.winners-table tbody tr:hover {
+  background: rgba(148, 163, 184, 0.08);
+}
